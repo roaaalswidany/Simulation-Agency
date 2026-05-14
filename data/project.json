@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "client": "Ahmad",
+      "type": "sir",
+      "params": {"population": 1000, "beta": 0.3, "gamma": 0.1},
+      "status": "completed",
+      "result_csv": "sir_result_1.csv"
+    },
+     {
+      "id": 1,
+      "client": "roaa",
+      "type": "sir",
+      "params": {"population": 1000, "beta": 0.3, "gamma": 0.1},
+      "status": "completed",
+      "result_csv": "sir_result_1.csv"
+    }
+  ],
+  "next_id": 2
+}
